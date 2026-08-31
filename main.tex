@@ -1,0 +1,271 @@
+
+
+\documentclass{beamer}
+\usepackage[utf8]{ctex}
+\usepackage{multicol}
+\usetheme{Berkeley}
+
+\title{正电子的故事}
+\subtitle{The Story of the Positron}
+\author{ 许越戈 Jack Xu}
+\institute{西华师范大学}
+\date{\today}
+\AtBeginSection[]{
+    \begin{frame}<beamer>{Outline}
+        \tableofcontents[currentsection,currentsubsection]
+    \end{frame}
+                 }
+\AtBeginSubsection[]{
+    \begin{frame}<beamer>{Outline}
+        \tableofcontents[currentsection,currentsubsection]
+    \end{frame}
+                    }
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+\begin{frame}{Outline} 
+    \tableofcontents
+\end{frame}
+\begin{section}{ 1. 量子力学历史回顾 A Historical Review of Quantum Mechanics}
+\begin{frame}{海森堡的魔法}
+\begin{columns}
+	\column{.4\textwidth}
+		    \begin{figure}[htb]
+	\centering
+	\includegraphics[width=0.9\linewidth]{屏幕截图 2025-09-18 225846.png}
+    \caption{Heisenberg(1901-1976)}
+            \end{figure}
+		\column{.6\textwidth}
+		\begin{itemize}
+			    \item   The story of the positron is a story of a physical discovery that was made by theoretical arguments.
+			    \item Quantum mechanics was discovered by Heisenberg in 1925. He brought out a new system of equations that called matrix mechanics. 
+		
+		\end{itemize}
+	\end{columns}
+
+\end{frame}
+\begin{frame}{矩阵力学}
+ The main feature of those equations were that they used dynamical variables which do not satisfy the communicative law of multiplication. 
+    \begin{equation}
+     UV\neq VU
+	\end{equation}
+In classical mechanics,dynamical variables follow the equations:
+     \begin{equation}
+\lbrace q_{s}, q_{r}\rbrace=0,\lbrace p_{s}, p_{r}\rbrace=0,
+\lbrace q_{s},p_{r}\rbrace=\delta_{rs}
+	\end{equation}
+Dirac introduced the relationship that between classical mechanics Poisson bracket and quantum Poisson bracket - Commutators:
+    \begin{equation}
+[ q_{s}, q_{r} ]=0,[ p_{s}, p_{r} ]=0,[ q_{s}, p_{r} ]=i\hbar \delta_{rs}
+	\end{equation}
+ In summary, it can be write down like；
+     \begin{equation}
+i\hbar \lbrace q_{s},p_{r}\rbrace=[q_{s}, p_{r}]
+	\end{equation}
+\end{frame}
+\begin{frame}{动力学方程}
+The effort is that we can immediately write the equation of motion in quantum mechanics
+    \begin{equation}
+\frac{\mathrm{d} A}{\mathrm{d} t}=\lbrace A,H \rbrace=\frac{1}{i\hbar}[A,H]
+	\end{equation}
+ But,in the following period of time,physicists did not fully understand what those dynamical variables represent.
+\end{frame}
+\begin{frame}{薛定谔的进展}
+   \begin{columns}
+       \column{.4\textwidth}
+		    \begin{figure}[htb]
+	\centering
+	\begin{minipage}{0.9\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{屏幕截图 2025-09-19 121542.png}
+		\caption{Erwin Schrödinger (1887-1961)}
+	\end{minipage}
+\end{figure}
+            
+		\column{.6\textwidth}
+		\begin{itemize}
+			    \item In 1926, Schrödinger independently developed a new system to describe quantum mechanics.
+			    \item Schrödinger’s theory provided a meaning to those non-commuting dynamical variables,that is interpreting them as operators operating on the wave function.
+                 \begin{equation}  
+                 \widehat{p}\psi=-i\hbar\frac{\partial }{\partial x}\psi,
+                \end{equation}
+                \begin{equation} 
+                \widehat{H}\psi=i\hbar\frac{\partial }{\partial t}\psi
+		          \end{equation}
+		\end{itemize}
+   \end{columns}
+   \end{frame}
+\end{section}
+\begin{section}{ 2.正电子的预言 The Prediction of Positrons}
+\begin{frame}{与狭义相对论的不符}
+\begin{columns}
+	\column{.3\textwidth}
+		  \begin{figure}[htb]
+	\centering
+	\includegraphics[width=0.9\linewidth]{屏幕截图 2025-09-19 215602.png}
+	\caption{Albert Einstein (1879—1955)}
+\end{figure}  
+		\column{.7\textwidth}
+		\begin{itemize}
+			    \item    This theory of relativity requires one to treat the time and some photos of the three dimensions of space.
+                \begin{equation}
+                        \binom{x}{ct}=\begin{pmatrix}
+                        \gamma & \beta\gamma \\
+                       \beta\gamma & \gamma
+                \end{pmatrix}
+                          \binom{x^{'}}{ct^{'}}
+                \end{equation}
+                \item  Either the Heisenberg form or Schrödinger form ,the variable t occurring in a prominent position.
+             
+			  \begin{equation}  
+                 \frac{\mathrm{d} A}{\mathrm{d} t}=\lbrace A,H \rbrace=\frac{1}{i\hbar}[A,H]
+                \end{equation}
+                \begin{equation} 
+                \widehat{H}\psi=i\hbar\frac{\partial }{\partial t}\psi
+		          \end{equation}
+		
+		\end{itemize}
+	\end{columns}
+\end{frame}
+\begin{frame}{狄拉克的努力}
+    \begin{columns}
+	\column{.4\textwidth}
+		   \begin{figure}[htb]
+	\centering
+	\includegraphics[width=\linewidth]{屏幕截图 2025-09-19 221831.png}
+	\caption{Paul  Dirac（1902—1984）}
+\end{figure}
+		\column{.6\textwidth}	
+  In 1927,due to the need to adapt the original wave equation to the requirements of relativity. two partial derivatives form \[
+\begin{equation}
+-\hbar^{2} \frac{\partial^{2}}{\partial t^{2}} \psi=\left(-\hbar^{2} c^{2} \nabla^{2}+m^{2} c^{4}\right) \psi
+\end{equation}
+ were used, but the powerful universality of variable transformations in the original Heisenberg or Schrödinger theories was lost.
+
+	\end{columns} 
+\end{frame}
+  \begin{frame}{与玻尔的讨论}
+  \begin{itemize}
+      \item Dirac:"I remember very much an incident at Nolvay conference in 1927. During the interval bone of the lectures Niels Bohr came up to me and asked me,“What are you working on now?"
+      \item "I told him I were trying to get a satisfactory a realistic theory on the electronic.Then he answered but Klein has already solved that problem.I started to explain to him that I was not satisfied with that. And wanted to explain to him why.But just then the next lecture started. I never did get a chance to explain it"
+  \end{itemize}
+ 
+  \end {frame}
+  
+
+\begin{frame}{对方程作出改变}
+    ....Because I think it grow up step by step and taking part in it. And then people want to scrap all its beauty and power， Then as I find just intolerable...
+
+    We must have a liner equation!
+       \begin{equation}
+    \mathrm{i} \hbar \frac{\partial \psi}{\partial t}=E \psi=\left(\alpha \hat{p} c+\beta m c^{2}\right) \psi
+\end{equation}
+"The most important square root in human history."
+    \end{frame}
+     \begin{frame}{负能解的讨论}
+  \begin{equation}
+   E= \pm \sqrt{m^{2} c^{4}+p^{2} c^{2}}
+\end{equation}      
+.... this void will have a set of physical quantities that are completely complementary to the negative-energy electrons: positive energy, positive mass, and positive charge. In other words, after the vacuum is excited by energy, it will produce an ordinary electron . Conversely, if the electron transitions back to the negative energy state, then this hole will be refilled. At this point, we will observe the annihilation of the electron-positive electron pair, and at the same time, two electrons' energy will be released....
+\end{frame}
+\end{section}
+\begin{section}{ 3.正电子如何被发现 How Were Positrons Discovered?}
+\begin{frame}{安德森的工作}
+In 1932,Carl David Anderson found Positrons,and was awarded Noble prize in 1936.
+\begin{figure}[htb]
+	\centering
+	\begin{minipage}{0.36\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{屏幕截图 2025-09-19 235709.png}
+		\caption{Carl David Anderson（1905-1991）}
+	\end{minipage} \hfill
+	\begin{minipage}{0.48\linewidth}
+		\centering
+		\includegraphics[width=\linewidth]{屏幕截图 2025-09-19 235807.png}
+		\caption{A track in the cloud chamber photo}
+	\end{minipage}
+\end{figure}
+
+\end{frame}
+\begin{frame}{失之交臂}
+\begin{columns}
+
+\column{.4\textwidth}
+\begin{figure}[htb]
+	\centering
+	\includegraphics[width=\linewidth]{image.png}
+\end{figure}
+
+\column{.6\textwidth}
+Shortly before Anderson's discovery, the Jolio-Curies Particle trails opposite to the direction of electron deflection were also found in the cloud chamber photos. If they realize that the charge carried by this particle is opposite to that of an electron, it will lead the research work towards the discovery of positrons. But unfortunately, they did not seriously study this phenomenon. They merely put forward an explanation that could not stand up to scrutiny and then let this particular phenomenon go.
+\end{columns}    
+\end{frame}
+
+\begin{frame}{赵忠尧与正电子发现}
+\begin{columns}
+\column{.4\textwidth}
+\begin{figure}[htb]
+	\centering
+	\includegraphics[width=\linewidth]{屏幕截图 2025-09-20 002001.png}
+	\caption{Z.Y.Zhao (1902-1998)}
+\end{figure}
+\column{.6\textwidth}
+In the spring of 1930, Zhao Zhongyao began a new experiment to observe the scattering phenomenon of hard gamma rays by heavy elements. The experiment ended in September.
+
+He discovered that along with the abnormal absorption of hard gamma rays in heavy elements, there exists a kind of "special radiation".  
+
+\end{columns}
+\end{frame}
+\end{section}
+
+\begin{section}{ 4.正电子如何走向应用 How Positrons Are Being Put to Use }
+
+\begin{frame}{Positron Emission Tomography}
+
+\begin{figure}[htb]
+	\centering
+	\includegraphics[width=\linewidth]{屏幕截图 2025-09-20 003941.png}
+\end{figure}
+\begin{equation}
+    e^{-} e^{+} \rightarrow \gamma \gamma
+\end{equation}
+\end{frame}
+
+\begin{frame}
+\begin{columns}
+\column{.4\textwidth}
+In 1953, W. H. Sweet and G. L. Brownell from Massachusetts General Hospital in the United States published an article on the application of coincidence detection to locate brain tumors. They placed a pair of NaI detectors on both sides of the head for coincidence detection and obtained a positron distribution map.
+\column{.6\textwidth}
+\begin{figure}[htb]
+	\centering
+	\includegraphics[width=\linewidth]{屏幕截图 2025-09-20 003112.png}
+\end{figure}
+
+\end{columns}
+\end{frame}
+
+\begin{frame}
+Professor Terpogossian from the University of Washington and Dr. Phelps were inspired by the first CT machine in 1976 and successfully brought the first commercial PET to the market.
+\begin{figure}[htb]
+	\centering
+	\includegraphics[width=\linewidth]{屏幕截图 2025-09-20 004915.png}
+\end{figure}
+\end{frame}
+\begin{frame}
+  D.W. Townsend was the first to propose the combination of PET and CT. In 1995, D.W. Townsend's team began their research journey at the University of Pittsburgh in the United States. After three years of hard work, they finally installed the first 60cm-diameter PET/CT prototype at the University of Pittsburgh Medical Center in 1998.
+ \begin{figure}[htb]
+	\centering
+	\includegraphics[width=0.25\linewidth]{屏幕截图 2025-09-20 005327.png}
+\end{figure}
+\end{frame}
+\begin{frame}
+ \Huge{\textbf{THANK YOU FOR YOUR LISTENING！}}
+\end{frame}
+
+\end{section}
+\end{document}
+
+
